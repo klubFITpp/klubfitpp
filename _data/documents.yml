@@ -13,7 +13,7 @@
     - name:
         cs: "Volební řád FIT++"
         en: "FIT++ Election rules"
-      url: "/documents/volebni_rad_2023.pdf"
+      url: "/documents/volebni_rad_2026.pdf"
 - title:
     cs: "Výroční zprávy"
     en: "Annual reports"
@@ -63,9 +63,13 @@
     en: "FIT++ Board meeting records"
   links:
     - name:
-        cs: "29. 10. 2026 - neschváleno"
-        en: "29 October 2026 - not approved"
-      url: "https://docs.google.com/document/d/1SbRY0xFg_04DlRkQplVV4BO7T-CP01JvvywlXrwfM7Y/edit?usp=sharing"
+        cs: "10. 12. 2026 - neschváleno"
+        en: "10 December 2026 - not approved"
+      url: "https://docs.google.com/document/d/1ni02aVddNBUVAB_jmU9iL7Fy6UMNWQJ5uWq8qN5xfak/edit?usp=sharing"
+    - name:
+        cs: "29. 10. 2026"
+        en: "29 October 2026"
+      url: "/documents/zapis/261029.pdf"
     - name:
         cs: "24. 9. 2026"
         en: "24 September 2026"
@@ -334,6 +338,10 @@
     cs: "Zrušené dokumenty"
     en: "Cancelled documents"
   links:
+    - name:
+        cs: "Volební řád (zrušen 10. 12. 2026)"
+        en: "Election rules (cancelled 10 December 2026)"
+      url: "/documents/zrusene/volebni_rad_2023.pdf"
     - name:
         cs: "Stanovy (zrušeny 1. 1. 2026)"
         en: "Statutes (cancelled 1 January 2026)"
