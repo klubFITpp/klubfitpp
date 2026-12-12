@@ -13,7 +13,7 @@
     - name:
         cs: "Volební řád FIT++"
         en: "FIT++ Election rules"
-      url: "/documents/volebni_rad_2023.pdf"
+      url: "/documents/volebni_rad_2026.pdf"
 - title:
     cs: "Výroční zprávy"
     en: "Annual reports"
@@ -63,9 +63,13 @@
     en: "FIT++ Board meeting records"
   links:
     - name:
-        cs: "29. 10. 2026 - neschváleno"
-        en: "29 October 2026 - not approved"
-      url: "https://docs.google.com/document/d/1SbRY0xFg_04DlRkQplVV4BO7T-CP01JvvywlXrwfM7Y/edit?usp=sharing"
+        cs: "10. 12. 2026 - neschváleno"
+        en: "10 December 2026 - not approved"
+      url: "https://docs.google.com/document/d/1ni02aVddNBUVAB_jmU9iL7Fy6UMNWQJ5uWq8qN5xfak/edit?usp=sharing"
+    - name:
+        cs: "29. 10. 2026"
+        en: "29 October 2026"
+      url: "/documents/zapis/261029.pdf"
     - name:
         cs: "24. 9. 2026"
         en: "24 September 2026"
@@ -335,6 +339,10 @@
     en: "Cancelled documents"
   links:
     - name:
+        cs: "Volební řád (zrušen 10. 12. 2026)"
+        en: "Election rules (cancelled 10 December 2026)"
+      url: "/documents/zrusene/volebni_rad_2023.pdf"
+    - name:
         cs: "Stanovy (zrušeny 1. 1. 2026)"
         en: "Statutes (cancelled 1 January 2026)"
       url: "/documents/zrusene/stanovy_2025.pdf"
@@ -366,13 +374,30 @@
     cs: |+
       Volby do Představenstva FIT++
       <br>
+      na volební období únor 2027 až leden 2028
+    en: |+
+      Elections to the FIT++ Board
+      <br>
+      for the term of February 2027 to January 2028
+  description:
+    cs: "FIT++ vyhlašuje volby do Představenstva."
+    en: "FIT++ is announcing elections to the Board."
+  links:
+    - name:
+        cs: "Informace k volbám"
+        en: "Election information"
+      url: "/documents/volby/2027/volby-do-Predstavenstva-2027-2028.pdf"
+- title:
+    cs: |+
+      Volby do Představenstva FIT++
+      <br>
       na volební období únor 2026 až leden 2027
     en: |+
       Elections to the FIT++ Board
       <br>
       for the term of February 2026 to January 2027
   description:
-    cs: "FIT++ Vyhlašuje volby do Představenstva."
+    cs: "FIT++ vyhlašuje volby do Představenstva."
     en: "FIT++ is announcing elections to the Board."
   links:
     - name:
