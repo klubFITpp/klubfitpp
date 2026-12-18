@@ -15,6 +15,9 @@
     en: Documents
   url: /documents
   burger: true
+- title: Wiki
+  url: https://wiki.fitpp.cz
+  burger: true
 - title:
     cs: Pro firmy
     en: For industry

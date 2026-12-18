@@ -7,7 +7,7 @@
     <div class="hello__nav">
       {% for link in site.data.navbar %}
         {% if link.burger != true %}
-          <a href={{ link.url | fixnavlink }} class="hello__nav__item__desktop hello__nav__item {% if page_url == link.url %} hello__nav__item__selected {% endif %} ">{{ link.title | tindex }}</a>
+          <a href="{{ link.url | fixnavlink }}" class="hello__nav__item__desktop hello__nav__item {% if page_url == link.url %} hello__nav__item__selected {% endif %} ">{{ link.title | tindex }}</a>
           <span class="hello__nav__logo__filler"></span>
         {% endif %}
       {% endfor %}
@@ -40,7 +40,7 @@
 
     <div class="hello__nav__dropdown hidden" id="nav_dropdown">
         {% for link in site.data.navbar %}
-        <a href={{ link.url | fixnavlink }} class="hello__nav__item {% if page.title == link.title %} hello__nav__item__selected {% endif %} {% if link.burger != true %}hello__nav__item__desktop{% endif %}">{{ link.title | tindex }}</a>
+        <a href="{{ link.url | fixnavlink }}" class="hello__nav__item {% if page.title == link.title %} hello__nav__item__selected {% endif %} {% if link.burger != true %}hello__nav__item__desktop{% endif %}">{{ link.title | tindex }}</a>
         {% endfor %}
         <!-- Do budoucnosti to mby chce nejakej dropdown, ale zatim to asi staci -->
         {% if site.active_lang == 'cs' %}
