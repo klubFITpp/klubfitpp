@@ -32,14 +32,18 @@ module Jekyll
       end
     end
 
+    EXTERNAL_LINK = %r{\A(?:[a-z][a-z0-9+.\-]*:|//|#)}i
+
     def fixnavlink(input)
       site = @context.registers[:site]
       default_lang = site.config['default_lang'] || 'en'
 
       return input if default_lang == site.active_lang
+      return input if input.to_s.match?(EXTERNAL_LINK)
 
-      "/".concat(site.active_lang).concat(input)
+      "/#{site.active_lang}#{input}"
     end
+
   end
 end
 

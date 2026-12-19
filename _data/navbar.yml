@@ -11,11 +11,14 @@
     en: Join us
   url: /pridejse
 - title:
+    cs: Pro firmy
+    en: For industry
+  url: /pro_firmy
+- title:
     cs: Dokumenty
     en: Documents
   url: /documents
   burger: true
-- title:
-    cs: Pro firmy
-    en: For industry
-  url: /pro_firmy
+- title: Wiki
+  url: https://wiki.fitpp.cz
+  burger: true
